@@ -1,0 +1,10 @@
+{
+  "name": "LifeTrace (足迹)",
+  "description": "Your living travel journal, powered by AI. Effortlessly record travel moments, discover authentic rankings, copy itineraries, find buddies, and plan trips.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

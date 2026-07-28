@@ -1,0 +1,60 @@
+{
+  "collections": {
+    "users": {
+      "schema": {
+        "uid": "string",
+        "email": "string",
+        "displayName": "string",
+        "photoURL": "string",
+        "dnaBadge": "string",
+        "dnaScores": "object",
+        "createdAt": "string"
+      },
+      "indexes": []
+    },
+    "itineraries": {
+      "schema": {
+        "id": "string",
+        "userId": "string",
+        "title": "string",
+        "destination": "string",
+        "days": "array",
+        "budgetBreakdown": "object",
+        "createdAt": "string"
+      },
+      "indexes": [
+        {
+          "fields": [
+            {"fieldPath": "userId", "order": "ASCENDING"},
+            {"fieldPath": "createdAt", "order": "DESCENDING"}
+          ]
+        }
+      ]
+    },
+    "vlogs": {
+      "schema": {
+        "id": "string",
+        "userId": "string",
+        "userName": "string",
+        "userAvatar": "string",
+        "title": "string",
+        "description": "string",
+        "coverUrl": "string",
+        "videoUrl": "string",
+        "tags": "array",
+        "musicId": "string",
+        "colorGrade": "string",
+        "likes": "number",
+        "commentsCount": "number",
+        "createdAt": "string"
+      },
+      "indexes": [
+        {
+          "fields": [
+            {"fieldPath": "createdAt", "order": "DESCENDING"}
+          ]
+        }
+      ]
+    }
+  }
+}
